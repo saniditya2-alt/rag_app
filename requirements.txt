@@ -1,0 +1,14 @@
+streamlit
+langchain
+langchain-community
+langchain-text-splitters
+langchain-chroma
+langchain-huggingface
+langchain-groq
+langchain-transformers
+sentence-transformers
+pypdf
+pandas
+openpyxl
+python-dotenv
+
